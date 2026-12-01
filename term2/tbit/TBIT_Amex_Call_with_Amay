@@ -1,0 +1,221 @@
+# TBIT_Amex_Call_with_Amay
+
+## User Notes
+Amay is from Sales dept. Currently a PGPX student at IIMA.
+
+## Summary
+### Flow Summary
+Amay Charles explained Amex's GenAI rollout (about 70 to 80% usage, mainly ChatGPT), a ChatGPT-based exception-case triage project, the sales process and tools, and India's discount revenue barrier.
+
+### GenAI Adoption at Amex
+- Amex sanctioned GenAI for most employees last year, with roughly 70 to 80% usage across the company; ChatGPT was the main platform.
+    - Rolled out first to senior leaders, then to sales, sales strategy, risk and governance staff
+
+### AI Project for Sales Governance Exceptions
+- Amay Charles's sales strategy and governance team reviewed converted US SME opportunities against yearly rules of engagement, approving or rejecting them.
+    - Rejection meant the seller got no incentive on that deal
+- The exception team handled on-hold cases where sellers requested review with business justification outside existing rules.
+- Amay Charles built a ChatGPT project using prompt engineering, the team's frameworks and case data to categorize cases, flag high priority and longer-effort ones.
+- AI output drove delegation so each analyst received an equal number of cases with equal weightage; final judgment stayed with humans.
+- Required multiple iterations, feeding a month's worth of past and new cases with business justifications.
+
+### Card Sales Process
+- Clients are assigned to team portfolios based on revenue, spend and business performance, across three categories:
+    - Existing product expansion (e.g. limit increase)
+    - New product expansion (another card for an existing client)
+    - Net new client
+- Sellers email to book time, then pitch benefits such as points, welcome bonuses, spend-linked extras and very high limit cards.
+- Clients often need time to think; sellers follow up, repitching the same or a better product tailored to their needs.
+- Calls were recorded and emails uploaded to a portal, which the governance team used to validate deals.
+
+### Sales Tools and Productivity
+- In-house portals give full card info: payment history, recent spend, multi-year spend data, location and where the card was used, plus merchant acceptance data.
+- Data use is tightly governed by compliance and cannot be shared across teams.
+- Dun & Bradstreet was a third-option fallback, likely for location finding, when in-house tools lacked data.
+- Main seller feedback: they want to sell, not spend time feeding data or raising cases on portals.
+- Working with the tech team, Salesforce logging was moved to auto-update, including automatic call uploads, which worked to free seller time.
+
+### India Market Challenge: Discount Revenue
+- Amex is end-to-end (own cards and network), unlike Visa or MasterCard, and earns mainly from discount revenue charged to merchants.
+    - Example: ₹100 sale at 2% means merchant gets ₹98, Amex ₹2
+- Small Indian merchants resist 3 to 4% rates when Visa and MasterCard take about 1%, especially for small tickets like ₹500 to ₹1,500 meals.
+- Low merchant acceptance reduces card usage, which reduces card demand: a self-reinforcing cycle.
+
+### Suggested Case Study Angle
+- Amay Charles suggested the case study explore how Amex could grow in India, including whether to reach India 2 and India 3 cost-sensitive segments or stay premium.
+
+## Transcript
+[00:00] Speaker 1: The management role, so I guess we can ask questions accordingly. So, Amay, whatever you think would be relevant for the project—something that is not, uh, generally, you know, mentioned. Or if you had seen a—like, I had shared a document in that a few pointers, like basically what Amex is about basic introduction was given.
+[00:27] Speaker 1:  So anything that you would like to share?
+[00:31] Amay Charles:  Sure. Uh, like, happy to answer any questions that you may have, like, for now. And then I can, like, you know, give you another brief, okay?
+[00:39] Amay Charles:  That could be relevant from the— I think the technology point of view is what I think you guys want, right? Like in terms of systems or AI usage, etc.
+[00:49] Speaker 1:  Yeah, so I guess since we started off with AI, then what about AI, anything that you think?
+[00:57] Amay Charles:  So Amex, uh, recently, like last year I think, they wrote— they sanctioned GenAI for everyone, like most of the employees. I think it was around 70 to 80% usage across the company. It initially rolled it out to the senior leaders, but then eventually to sales colleagues and us as well, like people who are doing the sales strategy work or risk work or, you know, managing that risk and governance.
+[01:23] Amay Charles:  So the platform that we were using was ChatGPT, and that was, I think that was the major chunk of it. Yeah, I mean, again, do you want me to answer any projects or how we use it?
+[01:38] Amay Charles:  That way I can go ahead with it.
+[01:40] Speaker 1:  Uh, yes. Along with that, can we— if you allow us, can we record this call to refer later if needed?
+[01:46] Amay Charles:  Sure, sure. Yeah, yeah.
+[01:47] Speaker 1:  I'll just start it. Okay. So, uh, since you're sales— from sales team, what we wanted to know is that, like, what were the exact purpose that you were using these AI tools to?
+[02:04] Speaker 1:  So you mentioned ChatGPT. So what was it for, like, scoring, drafting proposals, or anything in general?
+[02:10] Speaker 1:  And how do you think, or how do you observe, like, what did you observe that AI adoption pace or AI adoption is general in Amex compared to other companies right now?
+[02:24] Amay Charles:  Okay, uh, so I was in the sales strategy and governance role. So here we used to monitor the sales activities or the opportunities that were converted by the sellers. Sellers who were selling Amex products across US estimates.
+[02:37] Amay Charles:  So my team and I, we used to sit together, we used to extract these opportunities, review them, and provide a recommendation. Recommendation basis the governance framework or the rules of engagements that we as a team had decided during the start of the year.
+[02:51] Amay Charles:  So each opportunity which is being converted would then be reviewed by us. We'd either approve or reject it.
+[02:57] Amay Charles:  Rejection would mean the sales colleague won't get any incentives out of that deal that they had closed. Right?
+[03:04] Amay Charles:  In terms of AI usage, my team, since I was a part of the exception team, so cases which weren't falling into the category of straight-up approval were put on hold. And then sales colleagues have that option to really raise a request to, you know, to review it in a different lens with the proper business justification, like outside the rules that were already existing in the place.
+[03:25] Amay Charles:  So in terms of AI, how I designed it was, I designed a project wherein we can just, you know, put in the cases that were being submitted to us. Did the prompt engineering, applied all the frameworks that we had, gave the data, etc., right?
+[03:41] Amay Charles:  The final output was such that we could get a refined file as to, you know, this is the specific category that these cases are falling in. These are the cases that are on higher priority.
+[03:50] Amay Charles:  These are the cases that would require more time than usual. That would help us in the delegation of those cases.
+[03:56] Amay Charles:  Because ultimate judgment was still with us, like the humans. So we used AI plus human help to solve the cases.
+[04:04] Amay Charles:  Another advantage was when this delegation was being done via AI such as ChatGPT, these were the cases that were equally distributed in terms of weightage as well. For example, you would get three cases of higher priority, and so would Mithyush.
+[04:18] Amay Charles:  So there won't be any, you know, disproportionate or uncertain mismatch in terms of cases. For example, you won't get all three high priority versus Mithyush will get all three easy cases.
+[04:30] Amay Charles:  So he might get three early, you might get, like, you would get stuck throughout the week solving them up, right? So equal number of proportion of cases with equal weightage of importance were getting allocated to each of the analysts who were working on them.
+[04:41] Amay Charles:  So this is how I, like, me, my team and I, we used that AI model. And it required multiple, you know, iterations as well.
+[04:49] Amay Charles:  So multiple data was fed in. It was throughout the month's activity that, you know, we provided GPT with the multiple cases that were already being done, newer cases that were coming in with business justification, etc.
+[05:03] Speaker 1:  Got it.
+[05:03] Amay Charles:  Hope it answered the question.
+[05:05] Speaker 1:  Yeah, I think that's what we were looking for. So, uh, I would just like to come a little bit out of AI. And since you mentioned, so in our previous calls, we got to understand, correct me if I'm wrong here, that Amex is typically into the corporate deals, at least in India, and they don't have much of a retail presence.
+[05:27] Speaker 1:  And they have, like, a closed-loop advantage when it comes to the cards. Because they own the network, they own the banking setup and everything.
+[05:36] Speaker 1:  So that's where they differentiate themselves from the other network providers or other banks, etc. So I wanted to understand, along those lines, that how does a typical corporate card deal or a general deal happen, right, from conversion to sign contract in Amex?
+[05:53] Speaker 1:  And when these contracts are pitched, what are some of the key points that you would like to highlight in terms of, in terms of some, like, something that differentiates Amex?
+[06:06] Amay Charles:  So card deal as in the products that we are selling to the clients, the potential customers?
+[06:11] Speaker 1:  Yes.
+[06:11] Amay Charles:  Okay. Or card deals in terms of card usage. For example, when a card is being swiped by the certain vendor.
+[06:16] Amay Charles:  Which one would you like— would you want me to explain? There are two things.
+[06:21] Amay Charles:  Because the. The former one is about you getting an Amex card.
+[06:25] Speaker 1:  Yeah.
+[06:26] Amay Charles:  The latter one was you actually using the card to a certain vendor.
+[06:30] Speaker 1:  No, you getting an Amex card, I think. That's.
+[06:33] Amay Charles:  You getting that. Okay.
+[06:35] Speaker 1:  We can come to that point also later, if that's possible.
+[06:38] Amay Charles:  Yeah. No, no. Like, happy to help.
+[06:42] Amay Charles:  So how, when I used to see sales colleagues working on US SME deals, do you want me to keep it India-specific or in general?
+[06:50] Speaker 1:  In general. If we can.
+[06:52] Amay Charles:  In general, yeah, yeah.
+[06:52] Speaker 1:  Yeah, that's better.
+[06:54] Amay Charles:  Right. Correct. So since I was reviewing US SME deals, so we used to listen to the recorded lines, right?
+[07:00] Amay Charles:  Like, those calls were being recorded. There were email exchanges that used to happen, and that were also being uploaded on the portal that we could, you know, validate it from.
+[07:08] Amay Charles:  Right? So there was a set format that was being given by.
+[07:15] Amay Charles:  Give me one second.
+[07:20] Amay Charles:  Guys, can I take this call? Just give me a quick second.
+[07:22] Speaker 1:  Yeah, sure.
+[07:23] Amay Charles:  I'll be.
+[07:24] Speaker 1:  Yeah, take your time.
+[07:53] Speaker 1:  अभी रन हो रहा है ना शायद?
+[07:56] Amay Charles:  हाँ, एमईपी का है, किसी सेक्शन का। बट।
+[08:02] Speaker 1:  लोग तो बोल रहे हैं एमईपी का भी हो सकता है कुछ। तो अभी कल क्या-क्या हो सकता है? क्यूएम हो सकता है?
+[08:09] Amay Charles:  नो, नो, गाइस, कंप्लीटली डिफॉल्ट है।
+[08:11] Speaker 1:  या, या, मैच। एंड अनदर थिंग, अमय जस्ट गॉट प्लेस्ड इन जेनपैक्ट, सो।
+[08:16] Amay Charles:  ओके। It's just interchange between me and Vidyut, I think, probably.
+[08:22] Speaker 1:  Yeah, he got placed just today.
+[08:24] Amay Charles:  Congratulations. Thank you. Thank you so much.
+[08:29] Amay Charles:  Right, so, uh, yeah, in terms of deals that were being converted, right, like, so sales colleagues would, so these clients were, again, were distributed with respect to their revenue part, the spend part, how their business has been performing, right? We could get those parts information.
+[08:42] Amay Charles:  The clients were, again, segregated between two things, like, two major categories. One is existing product expansion.
+[08:48] Speaker 1:  Yeah.
+[08:48] Amay Charles:  And the other one is net new client, right? Any new client which is coming to Amex. And there was a third category as well, like, new product expansion as well.
+[08:56] Amay Charles:  So you have a product, you have one card, I'm giving you another card. Existing product is, I'm existingly, so you have a card, I'm increasing the limit.
+[09:05] Amay Charles:  That's one of those existing product expansion. And new card is, Mithyush doesn't use Amex at all, so we are pitching Mithyush with the new card or a new product.
+[09:14] Amay Charles:  So all these three categories were being catered, depending on the team, which team is handling. So each team was then assigned a portfolio that, you know, these are the potential customers that you should go ahead with.
+[09:24] Amay Charles:  The sales colleagues would then reach out to them via email, trying to block some time with them. Then on calls, they would pitch the, you know, they would start off with, that we know that you've been in this business, and in this particular line of work, we have certain product which could benefit you with these many points.
+[09:39] Amay Charles:  Welcome bonus, etc., right? Further benefits if you were to spend a certain limit during the initial months.
+[09:46] Amay Charles:  We could also give you, without limit, like, a very, very high limit card as well, if you were to use it at a certain extent, right? So all these things were being pitched to the client.
+[09:56] Amay Charles:  The client would then listen, understand, okay, this is what's something that I need. Oftentimes client is not very, you know, aligned with the offers, right?
+[10:06] Amay Charles:  They would want more time to think about. So they would leave the call, they would cut the call.
+[10:10] Amay Charles:  Then the sales colleague, it's sales colleague's job to, you know, push them, push the same product again, or a better product, understanding their needs, you know, reaching out to them, providing the right deal that they would take up for. So that, this was the whole process.
+[10:23] Amay Charles:  And that is how, like, each card or each lending product or any other product was being pitched to the customer.
+[10:30] Speaker 1:  Okay, got it. So what.
+[10:34] Amay Charles:  Yeah.
+[10:35] Speaker 1:  I'll just follow up on that. I have one more question along the similar lines, then you can proceed.
+[10:40] Amay Charles:  Yeah.
+[10:40] Speaker 1:  So, uh, you know, moving to the, like, the tools that you used to use for sales part. What do you guys use on a day-to-day basis for CRM, lead management, and pricing, and proposal tools and whatever? And any comments on that, how good they were, and what can be done to improve the experience or improve the productivity of employees on that front?
+[11:07] Amay Charles:  Right. So there was different servicing portals, there were different tools, the in-house tools that we had, right, that could give us the information on a certain card, like, full, full information on a certain card. We could just have to put in the number of that particular card, and we could get the, like, you know, the prior payments that have been paid by the card, any spend that has been produced on the card in the recent years, in the recent months, right?
+[11:28] Amay Charles:  This could give us an idea that, you know, this client is performing to a certain extent.
+[11:32] Speaker 1:  Okay.
+[11:32] Amay Charles:  We could also extract data from a resource management systems as well. That if I were to extract data of Aman, how much Aman is spending on each month, I would get that data. And if you have been an Amex customer for five years, I would get a data for five years itself.
+[11:46] Amay Charles:  So that could help me understand or do the spend analysis for the client. So all these things were being available to us, like, end-to-end information.
+[11:55] Amay Charles:  There were, it was, it was highly governed by the compliance that we can't share it across, right?
+[12:00] Speaker 1:  Yeah.
+[12:00] Amay Charles:  A few of the sales colleagues might not have that information, but sales colleagues would do have that information, you know, when they are, when you are there in their portfolio, then they would know that Aman is a client who's been there with Amex. He has used two, two cards before that are not very useful for him at this point in time. So I might have to pitch a third card to him and, you know, ask him to exit the prior two opportunities where he has been logged
+[12:24] Amay Charles:  in and not been using much. Give him the certain offers. Those are being done by the same portal itself.
+[12:29] Amay Charles:  So I could understand, you know, what is being spent, what you would spend potentially in the future, that would come in the spend analysis part. And any other details where you are located, your zip code, you know, where you have used the card, in which state, which city, that would also help us.
+[12:46] Speaker 1:  Got it.
+[12:46] Amay Charles:  And one advanced feature was, again, like, there are, they were, so Amex card can be used on different, different places. One, to the vendors who are also associated with Amex, right? And second, to places which the vendors are not associated, but they are somewhat accepting Amex, right?
+[13:06] Amay Charles:  So both of these information was also available to the sales colleagues.
+[13:09] Speaker 1:  Okay. So mostly it was in-house portal, you are saying, right? And.
+[13:14] Amay Charles:  Yeah, in-house portal.
+[13:15] Speaker 1:  Completely. Okay.
+[13:17] Amay Charles:  They can use, they can use, so they can use online available from, like, DNB. I'm forgetting the name.
+[13:22] Speaker 1:  Okay.
+[13:23] Amay Charles:  I'll give you a name. Just give me a second.
+[13:25] Speaker 1:  So what are the places that you can use Amex card, basically, in India? Like, what are the majority of the usage look like?
+[13:36] Amay Charles:  Sorry, just give me a quick second, guys.
+[13:44] Amay Charles:  Yeah, I think DNB, Dun & Bradstreet was used for location finding, I think. Correct.
+[13:53] Amay Charles:  But yeah, sorry, sorry.
+[13:54] Speaker 1:  Okay. DNB software, I got it. Okay, okay.
+[13:59] Amay Charles:  So that was, like, that was, that was the third option. Like, you can't use it straight away. If you're not able to find it from the in-house portals, in-house apps, then you can go ahead and search online.
+[14:09] Speaker 1:  Okay. And anything that, your personal opinion here, that anything that could have been done to improve it or something along those lines?
+[14:19] Amay Charles:  Improve what?
+[14:20] Speaker 1:  Anything that you felt like, okay, this is something that's really challenging, that I'm not able to do with this portal?
+[14:28] Amay Charles:  For the sales colleagues or to me, like, from the compliance point of view or governance? Like, who are we targeting?
+[14:35] Speaker 1:  Yeah. For you, if you have any inputs or from the sales team, if you can give inputs, that's great. Otherwise, from your.
+[14:42] Amay Charles:  I think one, yeah, so one feedback that we usually receive from sales team is, you know, sales people, they just want to sell, right? They just want to sell the product because that's how they're earning their A salaries and B, the incentives, right? They don't want to devote their time putting or feeding data on the portal, doing any analysis at the back end, right?
+[15:03] Amay Charles:  Their job is to sell the product. That's it.
+[15:06] Amay Charles:  So that is the feedback which we used to receive. And we used to design our process in a way that they are not devoting much of their time, valuable time, which could be used to sell potential products of American Express across customers.
+[15:19] Amay Charles:  So they can utilize that time to really invest on themselves. You know, just sell it across different clients.
+[15:26] Amay Charles:  They can just try. Because they get a lot of list of clients, right?
+[15:30] Amay Charles:  And only a few of them would respond. And out of those, few of them who are responding would eventually get converted, right?
+[15:35] Amay Charles:  So they don't want to waste that time, you know, putting a file on a portal, raising a case that, you know, my opportunity has been stuck in some place, right? So all these things were being done.
+[15:47] Amay Charles:  And we worked on them. We used to work with the tech team who used to design those portals.
+[15:51] Amay Charles:  We used Salesforce. I don't know if you guys have heard 1.4, right?
+[15:55] Amay Charles:  We used that portal to log everything on it, right? And they used to update everything there itself.
+[16:03] Amay Charles:  We moved it to auto updation so that they don't have to put in anything. Their calls were being uploaded there by themselves.
+[16:10] Amay Charles:  They don't have to, again, you know, paste the link of that call so that we could hear the recording. So everything we tried to, you know, automate it for them, and which eventually worked so that they could, you know, again, work on their own customers instead of putting it manually on those portals.
+[16:27] Speaker 1:  Okay. Makes sense. Mithyush, if you have any questions, go ahead.
+[16:33] Speaker 1:  I'm mostly done.
+[16:36] Sirigudi Midhush:  Yeah, so in terms of, like, the product itself, in India, like we mentioned, we use it majorly for the corporate clients. So what are the use cases that are there in India, and what do you think about improving that? Like, are there any scope of improvement for it?
+[16:59] Amay Charles:  In India, I don't, like, I didn't operate much, so I don't have the right answers. But I think an opportunity area for Amex, or the challenging point where the Amex has, where Amex has been working as an organization, is cutting the discount revenue. And we can't really match it with the competitors, right?
+[17:17] Amay Charles:  Because we are a, we are the end-to-end, we are not just a payments network. We are not Visa or MasterCard, right?
+[17:23] Amay Charles:  So the company is not, you know, so company, Amex is making their own cards, right? They have their own network, as Aman mentioned in the beginning, right?
+[17:33] Amay Charles:  We do end-to-end everything by, like, by ourselves, right? But when there are players like HDFC Bank, the commercial banks that exist, right?
+[17:42] Speaker 1:  Yeah.
+[17:42] Amay Charles:  They have a wider network. And the, and Mithyush, since you'll be joining American Express, what do you think, how does Amex earn? Like, what's the major source of revenue for the company?
+[17:54] Sirigudi Midhush:  So I think it has a particular fees that it, you know, for each transaction, it charges the.
+[18:03] Amay Charles:  Correct, correct.
+[18:04] Sirigudi Midhush:  Vendors.
+[18:05] Amay Charles:  That is, that is, the right word is discount revenue.
+[18:08] Sirigudi Midhush:  Discount revenue, yeah.
+[18:09] Amay Charles:  Yeah. So how it, how it happens is, like, you are a seller, you are selling a ₹100 product, but the customer has used an Amex card. And the discount revenue has been, like, the percentage has been fixed at 2%, right?
+[18:23] Amay Charles:  So you would receive ₹98, American Express would receive ₹2, client will pay ₹100.
+[18:31] Speaker 1:  Got it.
+[18:31] Amay Charles:  Right? So many, many customers in India, especially small businesses, won't agree with such a higher rate, right? They would say that 3% is higher, 4% is higher, whereas MasterCard and Visa are just taking 1%.
+[18:46] Speaker 1:  Yeah.
+[18:47] Amay Charles:  So that's, that is the main concern with Amex is, you know, because we hold a premium position in the market. And in developing nations like India, we need to also cater to audience who are not making of that high of a transaction. Oftentimes we go to a cafe, we are having a meal for, say, about ₹1,000, or ₹1,500, or at a dhaba, or at, like, a small restaurant, we are having a meal at ₹500, right?
+[19:10] Speaker 1:  Yeah.
+[19:11] Amay Charles:  So these smaller transactions are being catered by Visa and MasterCard more often as compared to Amex. So vendors are not really agreeing to get associated with American Express. And hence, those Amex cards are not being utilized or used in those specific shops or restaurants or cafes.
+[19:30] Amay Charles:  And because those cards are not being utilized, people won't buy it. So it's like a whole circle.
+[19:36] Speaker 1:  Okay.
+[19:38] Amay Charles:  Yeah.
+[19:43] Sirigudi Midhush:  Yeah, so again, back to you, is if there is anything else that we hadn't covered that you would like to say?
+[19:51] Amay Charles:  No, I think you guys have a lot of data now. You can, I think what you can do, since you're preparing a case study, you can also think of ways wherein Amex can grow within India. That could be a great opportunity.
+[20:02] Speaker 1:  Okay.
+[20:03] Amay Charles:  Yeah. Because Amex has been trying in terms of customer relations, trying in terms of customer service, providing better offers, better reward system, right? You know, right, India 1 population, India 2, India 3, right?
+[20:14] Amay Charles:  So India 1 population would be the target customer, but like, India 2 population, India 3 population, the aspirant class, or class which is more very cost sensitive, right? For them, how could Amex really reach?
+[20:28] Amay Charles:  Or do, or does Amex actually have to? I mean, like, do they actually need to pan or get spread across those classes as well?
+[20:37] Amay Charles:  Or should they remain at the premium level as they have been doing for so long? That is one answer that you can work upon.
+[20:45] Speaker 1:  Interesting.
+[20:47] Amay Charles:  Awesome.
+[20:49] Sirigudi Midhush:  Okay. So I think we covered all of the aspects that were necessary. I guess, Aman, are you here or?
+[20:58] Amay Charles:  I'm here.
+[21:00] Sirigudi Midhush:  Yeah, sure. I think that is all from my side as well.
+[21:05] Speaker 1:  Okay, sir. Then I think, thank you for the time, Aman. And congratulations once again for the gentle fact.
+[21:12] Speaker 1:  And enjoy the day.
+[21:13] Amay Charles:  Thank you so much.
+[21:13] Speaker 1:  We'll not trouble you much.
+[21:15] Amay Charles:  Yeah. No, no worries. Thank you so much, guys.
+[21:17] Amay Charles:  Hope I was able to help you guys.
+[21:18] Speaker 1:  Have fun, Amay.
+[21:19] Amay Charles:  Yeah. Yeah, thank you so much. Bye-bye.
+[21:21] Speaker 1:  Bye-bye.
+[21:22] Amay Charles:  Thank you for the time.
+[21:23] Speaker 1:  Right. Good night.
+[21:25] Amay Charles:  Good night.
