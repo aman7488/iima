@@ -1,0 +1,326 @@
+# TBIT_Amex_Call_with_Vivek_Transcript
+
+## Summary
+### Flow Summary
+Ex-AmEx fraud-risk input for the project report: the authorizations modernization (legacy data migration), slow GenAI adoption due to regulation, a closed-loop data advantage behind premium merchant rates, and a credit-card-only focus.
+
+### Legacy Systems and Data Migration
+- AmEx is running an authorizations modernization program, moving huge transaction data from legacy systems to newer ones, said to save millions of dollars a year.
+- Legacy systems date from the '80s and '90s, are costly to maintain, and inefficient; migration should improve efficiency, cut maintenance cost and ease scaling.
+- Migration challenges seen firsthand:
+    - Many redundant variables
+    - Legacy variable logic hard to understand, often built by teams that have left
+    - Replicating exact logic on new tables and sources without delays
+    - Heavy collaboration across multiple teams
+
+### Tech Stack and AI Adoption
+- Fraud modeling work used a basic stack: Google Cloud (GCP), Hive SQL (heard as 'Hywind SQL') for databases, and Jupyter Notebook.
+- Management pushes GenAI initiatives, but adoption lags other companies: only ChatGPT access, no agentic AI, as of about 6 months ago.
+- Custom GPTs were used for basic tasks: checking documents meet regulatory formats, and learning tools built from knowledge-transfer transcripts for juniors.
+- Slow pace attributed to heavy banking regulation and low competitive need, since AI does not disrupt banks' core business.
+- Machine learning has powered credit and fraud risk models since about 2008-2009; blockchain adoption seen as unlikely due to regulation and no incentive.
+
+### Closed-Loop Model and Competition
+- AmEx acts as issuer, acquirer and network, so it holds both bank and network data that Visa, Mastercard or banks lack alone.
+- That data yields better fraud and risk models, which justifies charging merchants the highest rates, along with access to an affluent customer base.
+- Visa and Mastercard hold roughly 80% to 90% market share; AmEx targets a niche of premium cards and affluent customers with higher transaction amounts.
+- Visa and Mastercard are network providers, not banks: they issue no credit lines and carry no credit risk.
+
+### Business Mix and Expansion
+- In India AmEx business is almost entirely commercial (corporate cards via company tie-ups); US mix is uncertain, possibly more retail.
+- Open question for the report: why a 175-year-old company stays only in credit cards; leaders gave no solid answer, but personal loans are being explored.
+- Plausible reason: home and other loans are capital-heavy with long payback and about 7% interest, while monthly card billing gives higher return on capital.
+- Suggested expansion ideas: secured loans to lower risk, and private equity leveraging end-to-end business data (reportedly already being explored).
+
+### Fraud Patterns
+- Common frauds: stolen cards, fake cards maxed out before fleeing the country, and identity theft used to open and max out cards.
+- Detection is predictive pattern analysis on past fraud; e.g. a premium AmEx card swiped at a shady merchant is likely fraud.
+- No knowledge of AmEx's CRM model; secondary research online is suggested.
+
+### Organization and Culture
+- Business and tech alignment is smoother than at other banks, with mediating teams; stakeholders are product owner, data steward, business team and tech team.
+- Strong retention: many teammates had 5+ years, some 15 to 20 years at AmEx; no layoffs, even in COVID (bonuses cut instead).
+- No recent hiring or reskilling changes observed; a possible India acquisition for customer onboarding or credit risk monitoring was unconfirmed.
+
+## Transcript
+[00:01] Speaker 1: Yeah, uh, I'll load up. Are there any flagged transactions? Flagged transactions.
+[00:06] Speaker 2:  Okay.
+[00:06] Speaker 1:  Fraud risk models, fraud— uh, transaction-level fraud detection.
+[00:12] Speaker 2:  Okay, fraud detection.
+[00:14] Speaker 1:  Yeah.
+[00:19] Speaker 2:  Okay, so, uh, in your opinion— like, I shared the questionnaire, but, uh, let's start with the operational gaps. You know, what are the biggest legacy systems? You know, what are the workflows that are being implemented at AmEx?
+[00:37] Speaker 2:  What are the new IT upgrades that were rolled out?
+[00:43] Speaker 1:  So, one of the major, uh, changes which is happening as of now— when I was there as well— is that they're shifting from the legacy system to the transactions data.
+[00:55] Speaker 1:  They're— it's basically very huge.
+[00:58] Speaker 2:  Hmm.
+[00:59] Speaker 1:  And that is being shifted from the legacy systems to modern systems. So we have this authorizations modernization program, uh, through which we're shifting the, uh, the database from the legacy system to a newer system. That is, like, a major overhaul, uh, I think it is said to save some millions of dollars every year.
+[01:21] Speaker 2:  Okay.
+[01:24] Speaker 1:  And also efficiency also will increase, definitely. Redundancies will also decrease.
+[01:31] Speaker 2:  Okay. So, uh, you know, before even I ask the other questions, what are— what do you think we should know about American Express? Like, what we should add in the project report, specifically?
+[01:46] Speaker 2:  Anything interesting that you would mention?
+[01:54] Speaker 1:  Anything interesting?
+[01:56] Speaker 2:  Yeah.
+[02:01] Speaker 1:  I mean, I just had an interesting question, actually. Why American Express is only in credit cards?
+[02:06] Speaker 2:  Mm-hmm.
+[02:07] Speaker 1:  Being in one se— it's— it's an 175-year-old company.
+[02:10] Speaker 2:  Hmm.
+[02:11] Speaker 1:  And it's still only in credit cards.
+[02:13] Speaker 2:  Okay.
+[02:15] Speaker 1:  So that's the kind of thing which I felt interesting. It's just a question, and it's specific to the company. Uh, yeah, I did not really get the answer from there.
+[02:24] Speaker 1:  They're actually trying to expand as well to the personal loans and all that, seems like.
+[02:30] Speaker 2:  Okay.
+[02:34] Speaker 1:  Um, anything specific you want in— on, uh, about the company? I'm not sure if I— I don't find any specific interesting thing.
+[02:41] Speaker 2:  Okay, so let's carry on with the question. Like, what kind of technologies, uh, did you use at American Express? Uh, what kind of, you know, tech stack or, uh, yeah, specific software that are used there?
+[03:02] Speaker 1:  Okay, so in my line of work, we did— we did not use a lot of tech stack or anything like that. We mostly just, uh, fetched the data from the, uh, you know, database and then made a model on it. And it did not really require a lot of tech stack.
+[03:18] Speaker 1:  So, yeah, we basically used the, uh, Google Cloud GCP. And there is also Hywind SQL for the databases.
+[03:27] Speaker 1:  And there is Jupyter Notebook. The regular tech stack only, you know, nothing fancier or anything like that.
+[03:35] Speaker 2:  Mm-hmm. And what about the management and leadership? Like, uh, what do you think of the overall company's perspective and outlook?
+[03:47] Speaker 2:  And given the AI, uh, introduction, you know, surge in AI usage, what do you think the overall outlook is?
+[03:58] Speaker 1:  Yeah, I mean, every company is trying to, uh, adopt AI. They don't have any other option as of now. So even AmEx is also trying to adopt, uh, AI in all the processes.
+[04:10] Speaker 1:  There is a lot of push from the management. Uh, even when I was there last year, there was a lot of push from management to, you know, show some Gen AI initiatives, something in their workflow to, you know, using AI.
+[04:21] Speaker 1:  But I would say, compared to other companies, it is still, you know, slightly on the lower end. We only got the ChatGPT access.
+[04:30] Speaker 1:  That is what we got. Like, not— no agentic AI, nothing.
+[04:33] Speaker 1:  Just ChatGPT access is what we got. Uh, the reason behind this is that there are a lot of regulations here, uh, to adopt any new, new technologies.
+[04:42] Speaker 1:  All banks have a lot of reg- regulations. So any major changes in banks, uh, takes a lot of time.
+[04:48] Speaker 1:  So it's kind of slow, but yeah, we're, uh, catching up. As of now, just, I don't think— without agentic AI, just using a chatbot and ChatGPT, nothing— not many things will change.
+[05:00] Speaker 1:  We only, like, we created some custom GPTs to, uh, do some basic tasks, like checking the document, whether it's up to standards or not. Like, only basic ta- tasks which can be done by the ChatGPT bot directly.
+[05:13] Speaker 1:  But yeah, other than that, I mean, as you already know, without the agentic AI, or like, so you can't automate so many things, or automate the workflows completely.
+[05:22] Speaker 2:  Mm-hmm. Okay, so given that it's a bank, not much, uh, not many changes have been done. Okay.
+[05:29] Speaker 1:  Yeah, it's— the pace is slow. Pace is slow. Pace will always be slow, generally, with, uh, with banks, because there are a lot of regulations and, uh, they don't really need— they don't have the need as well.
+[05:41] Speaker 2:  Okay.
+[05:41] Speaker 1:  Unlike the tech companies. Tech companies are competing. They have the AI race.
+[05:45] Speaker 1:  Banks are not really competing. Their core business is not related to that, right?
+[05:49] Speaker 1:  It's not— not much of disruption from AI. So, yeah, I would say the pace is slower because of these two reasons.
+[05:58] Speaker 2:  Okay. Aman, tu kuch— uh, anything you would like to ask?
+[06:03] Speaker 1:  Uh, so I had, uh, I wanted to get a little bit of idea regarding competitors. So, uh, what I read about AmEx is that AmEx is, like, have a closed-loop kind of system, where they are issuer, acquirer, network, all at once. So, uh, how does that actually help us, or, like, how does that differentiate compared to other competitors, like Visa, MasterCard, these companies?
+[06:26] Speaker 1:  Yeah, so, uh, the differentiation is basically comes from the data, the data we get.
+[06:33] Speaker 2:  Okay.
+[06:33] Speaker 1:  Since it's a closed loop, we have all the data.
+[06:36] Speaker 2:  Oh, sure.
+[06:37] Speaker 1:  Let's say banks won't have the networking data, MasterCard, Visa, that network, card network data.
+[06:41] Speaker 2:  Ah.
+[06:41] Speaker 1:  And MasterCard, Visa won't have the bank data.
+[06:44] Speaker 2:  Okay.
+[06:45] Speaker 1:  But here, we are the— we are everything here, right? So we have all the data here. So we have better fraud models, better risk models.
+[06:52] Speaker 2:  Hmm.
+[06:53] Speaker 1:  So we can charge the higher merchant rate. So we— AmEx charges the highest, uh, NBR, right?
+[06:59] Speaker 2:  Yeah, it's a— uh, it's a premium segment.
+[07:02] Speaker 1:  No, it's— it's a premium. Uh, so, but it char— it doesn't charge from the customers. It charges from the merchants, right?
+[07:08] Speaker 1:  So the way it justifies itself is, one thing is, uh, saying that we are a closed-loop model. We provide, you know, better fraud and risk, you know, safety for you.
+[07:18] Speaker 2:  Hmm.
+[07:19] Speaker 1:  So the transactions will be, like, you won't— you won't face that fraud risk and, uh, great risk here. And the second thing is that the base of AmEx customers are basically fully affiliated. So if you want to get those affiliated customers, you need to, you know, pay us more.
+[07:32] Speaker 1:  That's kind of, uh, thing.
+[07:35] Speaker 2:  Okay.
+[07:35] Speaker 1:  With the merchants. That is why merchants also are paying more.
+[07:38] Speaker 2:  Hmm, okay, got it. So in that scenario, it helps.
+[07:42] Speaker 1:  Yeah, yeah. So basically, closed-loop basically helps with the data and better models, great and fraud risk.
+[07:47] Speaker 2:  And, uh, you, uh, mentioned that, uh, there is commercial business as well as retail business. So, uh, uh, I mean, so how does the AmEx balance, or where is the majority of the business in terms of revenues lying right now? What do you think?
+[08:04] Speaker 1:  Um, in India, I think it's completely in commercial. I don't— in retail, it's very less.
+[08:09] Speaker 2:  Oh, got it.
+[08:10] Speaker 1:  So as far as India is concerned, it's very less. But I'm not sure about the US. I think in the US, I think retail would be more.
+[08:17] Speaker 2:  Would be different.
+[08:17] Speaker 1:  Or maybe it's same. But I'm not sure of the exact weight it is. But in India too, it's completely commercial only.
+[08:23] Speaker 2:  Got it.
+[08:24] Speaker 1:  No one uses AmEx card in India, consumer-wise. But most of the companies give them AmEx card. Like, they have tie-ups with tech companies, so the company cards would also— many of the company cards would be AmEx.
+[08:37] Speaker 1:  So, yeah, commercial space is better in India.
+[08:41] Speaker 2:  Okay. Okay.
+[08:43] Speaker 1:  Uh, go ahead.
+[08:45] Speaker 2:  So given that you worked in fraud, what— what are the common kinds of, uh, fraud, uh, or, you know, anything that is important to know about in terms of fraud in credit card business?
+[09:06] Speaker 1:  Um, I mean, a lot— every kind of fraud happens. Basically, stolen credit cards, or they create some fake credit cards and just max it out, and they leave the country, or they st— they steal identities and then make credit cards from that identities, and then use the cards to, uh, you know, max out the limit. And then they don't pay back.
+[09:26] Speaker 2:  Hmm. So what do you think?
+[09:27] Speaker 1:  These kind of things happen. Um, it's basically pat- pattern detection only. If something seems odd, we flag it.
+[09:35] Speaker 2:  Okay, pattern detection.
+[09:35] Speaker 1:  To flag the transaction. It's, uh, like, let's say, we have the pattern of the previous frauds, right?
+[09:43] Speaker 1:  So from the prev— it's mostly predictive analysis from the previous data. So we build the models on top of it, and based on the patterns, we detect the fraud risk.
+[09:52] Speaker 2:  Okay.
+[09:54] Speaker 1:  Sometimes the merchant itself, uh, would seem phishy. Like, generally, AmEx people, like, they're mostly affiliated people, right? They won't go to some shady merchant and, uh, swipe their card.
+[10:06] Speaker 1:  So that would be an unclear thing which should stand out.
+[10:09] Speaker 2:  Hmm.
+[10:09] Speaker 1:  If a premium AmEx card is being swiped at a shady merchant, it is most likely fraud.
+[10:16] Speaker 2:  Okay.
+[10:16] Speaker 1:  Yeah. So those kind of things would be there. But again, it's just, like, normal data analysis insights.
+[10:22] Speaker 1:  If we use the fraud detection models, they give much more, uh, you know, better pattern detection.
+[10:31] Speaker 2:  Any, uh, idea about the CRM model for AmEx? How does this work out?
+[10:37] Speaker 1:  CRM model? No, no, no. I had— no.
+[10:41] Speaker 1:  I think secondary data is available then. Uh.
+[10:45] Speaker 2:  Mm-hmm.
+[10:46] Speaker 1:  It should be somewhere. I mean, online, or we'll find it out. Uh, CRM model, I had no idea.
+[10:51] Speaker 1:  I didn't work on it at all.
+[10:54] Speaker 2:  And, uh, what about IT challenges? Like, uh, I, uh, in terms of legacy system, you told that, uh, we are moving to some, uh, like, re.
+[11:02] Speaker 1:  New system. Uh, mig— data migration is happening, basically.
+[11:06] Speaker 2:  Data migration.
+[11:06] Speaker 1:  From legacy to, uh, newer systems.
+[11:09] Speaker 2:  Okay.
+[11:09] Speaker 1:  So that is the major IT challenge. So because the transactions data is huge, right? AmEx has a lot of, uh, customers, and credit card transactions happen— like, we get, I think, billions of transactions.
+[11:21] Speaker 2:  Ah. Yeah, correct.
+[11:22] Speaker 1:  So maintaining that— mainten— yeah, so the old, the legacy system has been, like, very old, maybe '80s, '90s, and it's just been bootstrap, bootstrapped on it.
+[11:32] Speaker 2:  Okay.
+[11:32] Speaker 1:  It's not a very efficient thing. And even maintaining that itself is, uh, uh, taking a lot of money.
+[11:38] Speaker 2:  Hmm.
+[11:38] Speaker 1:  So we are migrating it to new, newer systems. Uh, that would increase the efficiency, definitely, and also the cost to maintaining as well. And we can also scale it up better, easily.
+[11:47] Speaker 2:  Yes. So for the migration part, like, uh, what are some of the technologies that we are migrating, if you, uh, remember? And, uh, what is the issue in migration?
+[11:57] Speaker 2:  Like, since, uh, migra— migrating a lot of data and huge systems, it would be a little troublesome, right, for at least for the some few years that we are migrating. So what are the challenges that you think would be in this part, migration part itself?
+[12:12] Speaker 1:  Okay, okay. So I did work on, uh, a project related to that.
+[12:16] Speaker 2:  Hmm.
+[12:16] Speaker 1:  So data migration issues would be— one thing is when we are mi— when we are— when we are trying to migrate that, we— what we see is that there are a lot of redundant variables.
+[12:29] Speaker 2:  Okay.
+[12:30] Speaker 1:  And, uh, main— for some of the variables, we don't really understand the logic. They are, like, very legacy variables, and, uh, just understanding logic itself is very difficult. That variable would have been created by some team, and the team would— itself would have le- left the company.
+[12:44] Speaker 1:  So just gathering the information is a very big task.
+[12:48] Speaker 2:  Hmm.
+[12:49] Speaker 1:  And ensuring that, uh, the variable is replicated exactly in the newer system. Because in the newer, uh, system, like, the data— the data sources would also be new, the new tables.
+[12:59] Speaker 2:  Hmm.
+[13:00] Speaker 1:  So replicating the same logic in the newer system without any delays and everything. So that is one challenge. And understanding the variables itself and gathering the info across collaboration, multi, uh, we had to collaborate with multiple teams for that.
+[13:15] Speaker 2:  Okay.
+[13:15] Speaker 1:  Yeah, those are some of the major issues, like, operational challenges between that.
+[13:19] Speaker 2:  Hmm, hmm. Okay. Uh, okay.
+[13:22] Speaker 2:  Uh, so, uh, something related to that. I think you were in business strategy team, right?
+[13:27] Speaker 2:  So, uh, how do you think the alignment of business team and tech teams are there in AmEx? Because I think in business, uh, sorry, in banks, it's generally not very flu— uh, like, smooth.
+[13:38] Speaker 2:  So what was your experience in AmEx?
+[13:42] Speaker 1:  Uh, so I would say it's smoother. It's definitely smoother than other banks, definitely.
+[13:48] Speaker 2:  Hmm.
+[13:49] Speaker 1:  Uh, but yeah, that attraction would be there still. But it's better here. It's better.
+[13:54] Speaker 1:  So the leaders have one recent understanding, and they've been doing this for, you know, a lot of years. So they have the workflow set up, and everything generally happens smoothly, unless something very new, uh, comes up.
+[14:07] Speaker 1:  But yeah, there are some teams which mediate between the tech teams and the business strategies teams as well.
+[14:12] Speaker 2:  Okay.
+[14:13] Speaker 1:  So yeah, there are— the flows are set up, and it generally happens smoothly most of the times.
+[14:20] Speaker 2:  And you'll have a product owner or product leader?
+[14:22] Speaker 1:  Yes, yes.
+[14:23] Speaker 2:  Yeah.
+[14:24] Speaker 1:  Yeah. So we have a product owner and a data steward and a business team, and then the tech team. Basically, for every— anything, these four teams are the, uh, stakeholders.
+[14:34] Speaker 2:  Hmm, okay.
+[14:37] Speaker 2:  Uh, huh, go ahead with this.
+[14:41] Speaker 3:  I think I— if I— if we covered major— majority of the things. Like you said, in the interview, they asked me what, uh, other business can AmEx get into. So one thing that came to my mind, I said, uh, uh, it should get into private equity because, because it knows how businesses work, which businesses are doing good, uh, have, uh, success because it has end-to-end, uh, data, right?
+[15:12] Speaker 3:  So.
+[15:13] Speaker 2:  Mm-hmm.
+[15:13] Speaker 3:  Yeah. That's what I said. And he kind of suggested that it is probably getting into it.
+[15:19] Speaker 3:  So.
+[15:19] Speaker 1:  Yeah, yeah. Yeah. Huh.
+[15:21] Speaker 1:  Huh, I think most of the banks, let's say, other than AmEx, let's say Goldman Sachs or JP Morgan, they're in every financial service, right? Private equity, investment banking, everything they're in.
+[15:31] Speaker 2:  Hmm.
+[15:32] Speaker 1:  So ideally, AmEx also should expand. Like I said, they're only in credit cards. They should at least expand the loans.
+[15:37] Speaker 1:  Because credit cards itself is a risky business. The— it's unsecured loan, right?
+[15:42] Speaker 1:  There is no collateral.
+[15:43] Speaker 2:  Hmm.
+[15:43] Speaker 1:  They can maybe move towards some home loan or some collateral— secured loans, we call it, right? Secured loans, they can move. The risk would be lower, and, uh, they could also get more money as well.
+[15:55] Speaker 1:  But yeah, I did— I did ask this question to some of the leaders, and they said they really did not have a solid answer. They said they're— we are looking into it, where we are expanding into personal loans.
+[16:05] Speaker 1:  But yeah, it's 175-year-old company. I think there should be some solid reason why they did not move it, move into, uh, other loans.
+[16:12] Speaker 1:  I don't know.
+[16:13] Speaker 2:  Hmm.
+[16:16] Speaker 1:  Hmm, yeah.
+[16:17] Speaker 3:  That has to be. I mean, it's— it's not like they don't know the rule book.
+[16:20] Speaker 1:  Yeah, yeah, they should have known. One reason which I got to know, uh, one reason which I found, uh, you know, reasonable is that, uh, the home loans and, let's say, other loans are very capital-heavy. So we have to put in, like, give 1 crore loan, and we have to wait for 15 years to get that back, and we'll just be getting 7% interest rate.
+[16:39] Speaker 2:  Hmm.
+[16:39] Speaker 1:  Here, it's not like that, right? We get the credit card bill every one month. So we don't have to invest a lot of capital.
+[16:45] Speaker 2:  Hmm.
+[16:46] Speaker 1:  So the return on investment capital would be higher here. So less capital intents, and they have created a niche around it anyway. So that seemed, uh, more, uh, logical to me.
+[16:58] Speaker 2:  More less capital. Got it.
+[17:00] Speaker 1:  Yeah, yeah.
+[17:01] Speaker 2:  Okay. And, uh, I remember you were telling something around AI, but I want to know a little bit more about it. So, uh, they have rolled out Copilot and other, uh, coding assistant tools.
+[17:12] Speaker 1:  Yes, yes.
+[17:13] Speaker 2:  Uh, apart from that, are they doing anything? Uh, because they have mentioned, I think, in some articles, uh, in the recent news that, uh, they are using AI in credit and risk fraud, and they— they are, in fact, using it for quite a few years. Uh.
+[17:26] Speaker 1:  Yes.
+[17:27] Speaker 2:  It was a little, uh, maybe it would be in some, uh, few teams. But what is your— your view in general? And also, how are they using GenAI, uh, right now?
+[17:40] Speaker 1:  So no, AI itself has been there in credit and fraud risk from maybe 2008, 2009.
+[17:46] Speaker 2:  Oh.
+[17:47] Speaker 1:  Like, all the machine learning algorithms are AI, right? The— it depends on how you classify AIs.
+[17:52] Speaker 2:  Yeah.
+[17:52] Speaker 1:  If you consider linear regression as AI, then it is AI, definitely. So all credit and fraud risk detection models work on machine learning algorithms only.
+[18:02] Speaker 2:  Hmm.
+[18:02] Speaker 1:  So in that view, it is completely AI only. All models are AI. I was majorly talking about this agentic AI specifically.
+[18:10] Speaker 2:  Got it. That's fair. So, uh, I will follow up on that.
+[18:14] Speaker 2:  So in terms of the newer technology, the pioneer technology, like, uh, GenAI, agentic AI, or, uh, blockchain, to, uh, what do you call it?
+[18:23] Speaker 1:  Hmm.
+[18:23] Speaker 2:  Find something, something like that.
+[18:25] Speaker 1:  Hmm.
+[18:26] Speaker 2:  Have you heard anything interesting on that front?
+[18:29] Speaker 1:  I don't think blockchain— blockchain adoption would be very, very difficult. It is— it is, again, a lot of regulations. For a mainstream bank to adopt blockchain, I don't think they have an incentive as well.
+[18:39] Speaker 1:  Uh, coming to the GenAI technologies, huh, uh, like I said, it has been slow. When I was there, I think it's been almost 6 months I left the company.
+[18:48] Speaker 1:  Maybe some changes would have happened. But they were majorly, uh, doing custom GPTs.
+[18:53] Speaker 1:  So, uh, you know about the custom GPTs, right? We just train the GPT, and we use it, let's say, to for learning and development.
+[19:01] Speaker 1:  Uh, maybe we give the KD transcripts to a GPT and then create a custom GPT and, uh, give it to the juniors to ask some questions and interact with them, and then get to know about the KD. And there was one other usage which was for, uh, document verification.
+[19:18] Speaker 1:  Some regulatory requirements, uh, every document should be in that exact format.
+[19:23] Speaker 2:  Okay.
+[19:23] Speaker 1:  So to check that whether the document is exactly in that format or not, they created some custom GPTs. But it was mostly on the custom GPTs. It is basically a chatbot wrap— ChatGPT wrapper only.
+[19:34] Speaker 2:  Okay.
+[19:35] Speaker 1:  Just giving a specialized prompt to that. So we can't do much around it, but, uh, they're doing what they can do from that.
+[19:44] Speaker 2:  Hmm, hmm.
+[19:48] Speaker 2:  Okay.
+[19:49] Speaker 1:  Again, I think they would have, uh, gotten newer initiatives by now. But, uh, when I was working, this was the case.
+[19:55] Speaker 2:  No, in general, I have also observed that, that because banks are a little bit, uh, regu— regulated, uh, bodies, right?
+[20:02] Speaker 1:  Yes, yes.
+[20:02] Speaker 2:  They are slower in adopting these new technologies that.
+[20:06] Speaker 1:  Yes.
+[20:06] Speaker 2:  That are a little skeptical. So it might be the case.
+[20:10] Speaker 1:  Hmm, hmm. Okay.
+[20:14] Speaker 3:  So it's called a bank, but Mastercard Visa are they also called banks though?
+[20:20] Speaker 1:  No, no. They are network providers, card network providers.
+[20:23] Speaker 3:  Yeah, they are. Because it's end-to-end, this is called a bank, basically. That's about it.
+[20:29] Speaker 1:  Yeah, they basically issue a credit card and they give the loan, right?
+[20:33] Speaker 2:  Hmm.
+[20:34] Speaker 1:  So Mastercard— Mastercard does not give that credit card.
+[20:38] Speaker 3:  Yeah.
+[20:38] Speaker 1:  The credit line. It's like a— you're giving a loan. The loan is given by the bank.
+[20:43] Speaker 3:  Bank.
+[20:43] Speaker 1:  But the card network is provided by the Mastercard.
+[20:46] Speaker 3:  Yeah.
+[20:46] Speaker 1:  So they are not a bank. They're not issuing anything. They don't have account number.
+[20:49] Speaker 1:  They don't have any ca— credit risk from their side.
+[20:52] Speaker 2:  AmEx has both, actually. Uh, also, uh, it is also a network provider, but they also have their own cards. So it's like bank.
+[20:58] Speaker 1:  Yeah, yeah. Closer loop system, yeah. They have one.
+[21:01] Speaker 2:  Exactly.
+[21:04] Speaker 1:  So I think their, uh, competitor also, you talk about in network provider, the Visa, Mastercard would be the competitor. In banks, the other competitors would change something. Yeah, yeah, JP Morgan, Wispr, yeah.
+[21:18] Speaker 2:  Okay.
+[21:20] Speaker 1:  But again, the AmEx is more of a niche, niche segment.
+[21:24] Speaker 2:  Okay. Got it.
+[21:25] Speaker 1:  Like, Mastercard and Visa have, like, 80%, 90% market share, I guess.
+[21:29] Speaker 2:  Hmm, hmm, hmm.
+[21:30] Speaker 1:  So not much of a competitor to them in the volume of transactions.
+[21:34] Speaker 2:  Yeah.
+[21:35] Speaker 1:  But they build a niche around it, like, uh, all the rich people use it. So the percentage they get from these transactions is the wha— the transaction amount is higher here.
+[21:45] Speaker 2:  Hmm.
+[21:46] Speaker 1:  Yeah.
+[21:46] Speaker 2:  Okay.
+[21:46] Speaker 1:  Similar to the, like, even if you compare with the mainstream banks, their volume is much, much bigger. Like, giving— they give a lot of loans compared to AmEx. So even, like, they are not competitors.
+[21:58] Speaker 1:  We are not competing with them as well. Like, only in niche segment, uh, only targeting affiliate customers.
+[22:04] Speaker 1:  That's the niche AmEx targets mainly.
+[22:06] Speaker 2:  Hmm. Okay.
+[22:08] Speaker 1:  And premium credit cards, uh, that's a niche, actually.
+[22:13] Speaker 2:  Uh, any idea how, uh, AmEx is doing in terms of acquiring new companies or any recent acquisition or something happened?
+[22:22] Speaker 1:  Uh.
+[22:22] Speaker 2:  I think there was some hypercard, but, uh, have you, uh, like, firsthand experienced something around that? Some kind of restructure from that?
+[22:30] Speaker 1:  No.
+[22:30] Speaker 2:  No?
+[22:31] Speaker 1:  Yeah, I, I, I heard of an acquisition which was from India only, I think. Something related to customer onboarding, something which would help in the customer onboarding.
+[22:40] Speaker 2:  Okay.
+[22:40] Speaker 1:  Or credit risk, uh, monitoring. But I'm not completely sure of the acquiral, uh, acquisition.
+[22:46] Speaker 2:  How is— how does AmEx doing in general in terms of hiring, reskilling, uh, or the, the ways in which your teams work, like, these days?
+[22:55] Speaker 1:  Ah, huh. So generally, AmEx has a very good work culture.
+[22:59] Speaker 2:  Ah.
+[22:59] Speaker 1:  Most of them, like, it's in proper MNC, and it— the work culture is pretty good. In my team when I joined, I think most of the people in the team are at least 5 years. Like, they've been working in AmEx for 5 years, and there are some 15, 20 years, uh, work ex people as well.
+[23:17] Speaker 1:  Like, 15, 20, 20 years in work in AmEx only. So that says a lot about the company.
+[23:22] Speaker 1:  Like, if they're staying for 15, 20 years in the same company, it should be good. They're doing something right.
+[23:28] Speaker 2:  Any challenge that you saw recently? Not challenge as in, like, the ways in which, uh, AmEx used to hire or, uh, the reskilling, uh, what do you call it? The reskilling or something.
+[23:38] Speaker 2:  Any changes? Or are there still?
+[23:40] Speaker 1:  Uh, no. No, no. Not at least in our teams or not in the neighboring teams, I did not see any changes.
+[23:46] Speaker 1:  It was just as usual.
+[23:48] Speaker 2:  Okay. So there was no, uh, firing, like, firing of people or not, uh, uh, rapid hiring, something like that?
+[23:56] Speaker 1:  No, no, no, no, no. Uh, during my tenure, there was no firing. Uh, I think even during COVID period, they clearly told that we won't fire any people.
+[24:04] Speaker 1:  We just, uh, uh, reduce the bonuses or something, but we won't fire any people. So AmEx was, uh, good in that.
+[24:12] Speaker 1:  You're in safe hands, guys.
+[24:14] Speaker 2:  Yeah.
+[24:15] Speaker 1:  Don't worry.
+[24:17] Speaker 3:  Aman went to Microsoft.
+[24:19] Speaker 1:  Yeah, yeah. He is— he is not in safe hand, yeah.
+[24:22] Speaker 2:  I am in safe hand.
+[24:24] Speaker 1:  You are in safe hand with this, yeah.
+[24:28] Speaker 2:  Okay. Uh, I, I think I am done from my side. If you have anything.
+[24:32] Speaker 3:  I'm also. Yeah, yeah. I've also asked, I think, all the kinds of questions.
+[24:38] Speaker 2:  Hmm.
+[24:38] Speaker 3:  That one.
+[24:40] Speaker 2:  Okay. Is there anything specific that we are really worried about? We'll catch you once again.
+[24:48] Speaker 1:  Sure, sure, sure.
+[24:49] Speaker 2:  Okay.
+[24:49] Speaker 1:  Sure, sure, sure.
+[24:51] Speaker 3:  Thank you, Vivek.
+[24:52] Speaker 1:  No problem. See you.
+[24:54] Speaker 3:  See you. Bye.
